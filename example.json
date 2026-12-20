@@ -1,0 +1,8 @@
+{
+  "query": "notice cancellation",
+  "clauses": {
+    "Section 4": "Cancellation requires 30 days notice.",
+    "Section 7": "Price changes require written notice.",
+    "Section 9": "Support is available on weekdays."
+  }
+}
